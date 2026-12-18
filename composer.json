@@ -42,6 +42,11 @@
         "test": "@php vendor/bin/phpunit --colors=always"
     },
     "replace": {
-        "netgen/birthday-bundle": "*"
+        "netgen/birthday-bundle": "self.version"
+    },
+    "extra": {
+        "branch-alias": {
+            "dev-ibexa6": "5.0.x-dev"
+        }
     }
 }

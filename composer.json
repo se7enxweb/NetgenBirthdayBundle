@@ -16,7 +16,7 @@
         }
     ],
     "require": {
-        "ibexa/core": "^6.0",
+        "se7enxweb/exponential-platform-dxp-core": "^6.0.0.2",
         "twig/intl-extra": "^3.0"
     },
     "require-dev": {

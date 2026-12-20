@@ -1,5 +1,5 @@
 {
-    "name": "netgen/birthday-bundle",
+    "name": "se7enxweb/birthday-bundle",
     "description": "Netgen Birthday bundle for dates before 1970 in eZ Platform",
     "type": "ezplatform-bundle",
     "keywords": [
@@ -16,12 +16,16 @@
         }
     ],
     "require": {
+        "php": "^7.3 || ^8.0",
         "ezsystems/ezplatform-kernel": "^1.0",
         "twig/intl-extra": "^3.0"
     },
+    "replace": {
+        "netgen/birthday-bundle": "self.version"
+    },
     "require-dev": {
         "phpunit/phpunit": "^9.0",
-        "netgen/ez-forms-bundle": "^3.0"
+        "se7enxweb/ez-forms-bundle": "^3.0.2.1"
     },
     "minimum-stability": "dev",
     "prefer-stable": true,
@@ -43,7 +47,7 @@
     },
     "extra": {
         "branch-alias": {
-            "dev-master": "2.0.x-dev"
+            "dev-2.x": "2.0.x-dev"
         }
     }
 }

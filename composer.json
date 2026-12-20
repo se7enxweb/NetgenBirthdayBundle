@@ -1,5 +1,5 @@
 {
-    "name": "netgen/birthday-bundle",
+    "name": "se7enxweb/birthday-bundle",
     "description": "Netgen Birthday bundle for dates before 1970 in eZ Publish 5",
     "type": "ezplatform-bundle",
     "keywords": [
@@ -17,12 +17,16 @@
         }
     ],
     "require": {
+        "php": "^7.1 || ^8.0",
         "ezsystems/ezpublish-kernel": "^6.0 || ^7.0 || ^8.0",
         "twig/extensions": "^1.5"
     },
+    "replace": {
+        "netgen/birthday-bundle": "self.version"
+    },
     "require-dev": {
         "phpunit/phpunit": "^5.7",
-        "netgen/ez-forms-bundle": "*"
+        "se7enxweb/ez-forms-bundle": "^2.0.3.1"
     },
     "suggest": {
         "netgen/birthday": "To edit this field type in legacy administration interface",
@@ -43,7 +47,7 @@
     },
     "extra": {
         "branch-alias": {
-            "dev-master": "1.3.x-dev"
+            "dev-1.x": "1.3.x-dev"
         }
     }
 }

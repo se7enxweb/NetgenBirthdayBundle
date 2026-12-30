@@ -17,3 +17,9 @@ License and installation instructions
 * [Installation instructions](bundle/Resources/doc/INSTALL.md)
 
 * [Changelog](bundle/Resources/doc/CHANGELOG.md)
+
+## Copyright
+
+Copyright (C) 1998 - 2026 Exponential Foundation and 7x; All rights reserved.
+
+The copyright notices of the original authors stay valid.
